@@ -1,0 +1,8 @@
+# Created by the app at run time - never commit these
+Reports/
+TidyGearsPCToolkit/Reports/
+settings.json
+setup.json
+*.log
+# Release builds
+dist/

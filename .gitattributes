@@ -1,0 +1,5 @@
+# Line endings: the PowerShell app must keep LF; Windows launchers keep CRLF
+*.ps1 text eol=lf
+*.cmd text eol=crlf
+*.md  text eol=lf
+*.txt text eol=crlf
